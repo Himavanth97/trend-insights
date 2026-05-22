@@ -64,7 +64,7 @@ The project includes a production-grade CI/CD pipeline inside `.github/workflows
 ## 🔒 Step-by-Step GitHub Pushing & Authentication Guide
 
 If your Git push fails with an authentication error like:
-`fatal: Authentication failed for 'https://github.com/Himavanth97/Gitlab-CI-Project/'`
+`fatal: Authentication failed for 'https://github.com/Himavanth97/trend-insights/'`
 
 It means your terminal is not authenticated to write to your GitHub account. Follow these steps to resolve this securely and push the project.
 
@@ -90,7 +90,7 @@ git add .
 git commit -m "feat: init premium trend-insights analytics dashboard"
 
 # 4. Link your GitHub repository
-git remote add origin https://github.com/Himavanth97/Gitlab-CI-Project.git
+git remote add origin https://github.com/Himavanth97/trend-insights.git
 
 # 5. Push your code to GitHub
 git push -u origin main --force
@@ -101,4 +101,4 @@ When the terminal prompts you:
 - **Username**: Enter your GitHub username (`Himavanth97`)
 - **Password**: **Paste the Personal Access Token (PAT)** you copied in Step 1. *Do not enter your regular GitHub password; GitHub requires PATs for terminal pushes.*
 
-Once pushed, go to `https://github.com/Himavanth97/Gitlab-CI-Project/actions` to monitor your pipeline's build, test, and automated hosting run!
+Once pushed, go to `https://github.com/Himavanth97/trend-insights/actions` to monitor your pipeline's build, test, and automated hosting run!
